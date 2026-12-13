@@ -277,22 +277,22 @@ async function renderGame(gameId) {
           </div>
           <div class="form-group">
             <label for="t${t.id}_hearts">3 of Hearts:</label>
-            <input type="number" inputmode="numeric" id="t${t.id}_hearts" min="0" value="0">
+            <input type="number" inputmode="numeric" id="t${t.id}_hearts" min="0">
             <span class="hint">(x${THREES_HEARTS_POINTS} each)</span>
           </div>
           <div class="form-group">
             <label for="t${t.id}_clean">Clean Books:</label>
-            <input type="number" inputmode="numeric" id="t${t.id}_clean" min="0" value="0">
+            <input type="number" inputmode="numeric" id="t${t.id}_clean" min="0">
             <span class="hint">(x${CLEAN_BOOK_POINTS} each)</span>
           </div>
           <div class="form-group">
             <label for="t${t.id}_dirty">Dirty Books:</label>
-            <input type="number" inputmode="numeric" id="t${t.id}_dirty" min="0" value="0">
+            <input type="number" inputmode="numeric" id="t${t.id}_dirty" min="0">
             <span class="hint">(x${DIRTY_BOOK_POINTS} each)</span>
           </div>
           <div class="form-group">
             <label for="t${t.id}_discarded">Discarded Card Points:</label>
-            <input type="number" inputmode="numeric" id="t${t.id}_discarded" min="0" value="0">
+            <input type="number" inputmode="numeric" id="t${t.id}_discarded" min="0">
           </div>
         </div>
       </div>`
