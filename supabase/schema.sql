@@ -27,7 +27,7 @@ create table if not exists public.round_scores (
   threes_hearts     int not null default 0 check (threes_hearts >= 0),
   clean_books       int not null default 0 check (clean_books >= 0),
   dirty_books       int not null default 0 check (dirty_books >= 0),
-  discarded_points  int not null default 0 check (discarded_points >= 0),
+  discarded_points  int not null default 0,
   total_score       int not null default 0,
   created_at        timestamptz not null default now(),
   unique (game_id, team_id, round_number)   -- blocks double-submits

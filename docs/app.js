@@ -292,7 +292,7 @@ async function renderGame(gameId) {
           </div>
           <div class="form-group">
             <label for="t${t.id}_discarded">Discarded Card Points:</label>
-            <input type="number" inputmode="numeric" id="t${t.id}_discarded" min="0">
+            <input type="number" id="t${t.id}_discarded">
           </div>
         </div>
       </div>`
@@ -326,13 +326,14 @@ async function renderGame(gameId) {
     const btn = e.target.querySelector("button[type=submit]");
     btn.disabled = true;
     const num = (id) => Math.max(0, parseInt(document.getElementById(id).value, 10) || 0);
+    const signedNum = (id) => parseInt(document.getElementById(id).value, 10) || 0;
 
     const rows = teams.map((t) => {
       const finished = document.getElementById(`t${t.id}_finished`).checked;
       const hearts = num(`t${t.id}_hearts`);
       const clean = num(`t${t.id}_clean`);
       const dirty = num(`t${t.id}_dirty`);
-      const discarded = num(`t${t.id}_discarded`);
+      const discarded = signedNum(`t${t.id}_discarded`);
       const total =
         (finished ? FINISHED_FIRST_BONUS : 0) +
         hearts * THREES_HEARTS_POINTS +
